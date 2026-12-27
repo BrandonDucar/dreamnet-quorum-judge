@@ -1,0 +1,28 @@
+{
+  "name": "@dreamnet/quorum-judge",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Zero-dependency cross-family local dual-judge auditor & NoSelfCert-Bench for autonomous AI agents ($0/mo local hardware, cryptographic SHA-256 receipts, anti-self-certification).",
+  "bin": {
+    "dreamnet-quorum-judge": "./src/quorum-judge.mjs"
+  },
+  "scripts": {
+    "test": "node ./test/noselfcert-bench.test.mjs",
+    "bench": "node ./test/noselfcert-bench.test.mjs --verbose"
+  },
+  "keywords": [
+    "ai-agents",
+    "llm-judge",
+    "anti-reward-hacking",
+    "local-llm",
+    "ollama",
+    "llama-cpp",
+    "verification",
+    "cryptographic-receipts",
+    "agent-safety"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
